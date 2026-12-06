@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171c2e" />
+      <stop offset="100%" stop-color="#0d101b" />
+    </linearGradient>
+    <linearGradient id="linkGrad" x1="178" y1="185" x2="334" y2="327" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Minimalist App Squircle -->
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bgGrad)" stroke="#334155" stroke-width="6" />
+
+  <!-- Smooth Connector Link -->
+  <path
+    d="M 244 185 C 316 185, 196 327, 268 327"
+    stroke="url(#linkGrad)"
+    stroke-width="26"
+    stroke-linecap="round"
+  />
+
+  <!-- Top-Left Rounded Rectangle -->
+  <rect
+    x="96"
+    y="124"
+    width="156"
+    height="122"
+    rx="28"
+    fill="#1e2438"
+    stroke="#818cf8"
+    stroke-width="22"
+  />
+
+  <!-- Bottom-Right Rounded Rectangle -->
+  <rect
+    x="260"
+    y="266"
+    width="156"
+    height="122"
+    rx="28"
+    fill="#182235"
+    stroke="#38bdf8"
+    stroke-width="22"
+  />
+</svg>
